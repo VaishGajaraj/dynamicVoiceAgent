@@ -1,0 +1,10 @@
+"""Pydantic models for Sentrel AI Engine."""
+
+from pydantic import BaseModel
+
+
+class HealthResponse(BaseModel):
+    """Health check response model."""
+    status: str
+    service: str
+    version: str
