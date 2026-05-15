@@ -1,0 +1,17 @@
+{
+  "goal": {
+    "userName": "Alex",
+    "partySize": 4,
+    "dateISO": "2026-08-15",
+    "time": "19:00",
+    "toleranceMinutes": 30,
+    "notes": "Prefer a quiet table if possible."
+  },
+  "restaurants": [
+    { "id": "luigis", "name": "Luigi's Trattoria", "phoneE164": "+14155550101" },
+    { "id": "sakura", "name": "Sakura House", "phoneE164": "+14155550102" },
+    { "id": "elfarol", "name": "El Farol", "phoneE164": "+14155550103" }
+  ],
+  "maxConcurrentCalls": 30,
+  "dialRatePerSecond": 3
+}
